@@ -2,5 +2,6 @@ Project ideas for the upcoming LFDT mentorship project. Deadline is March 13th 2
 
 Ideas
 * migrate [wiki](https://lf-hyperledger.atlassian.net/wiki/spaces/BESU/pages/22157024/Hyperledger+Besu) to github
-* Continuous Benchmarking - integrate EVM benchmark tooling into CI
-* RPC performance testing and improvements - may be something in Hive already?
+* Performance
+  * Continuous Benchmarking - integrate EVM benchmark tooling into CI
+  * RPC performance testing and improvements - may be something in Hive already?
