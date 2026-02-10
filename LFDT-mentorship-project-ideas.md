@@ -1,3 +1,4 @@
 Project ideas for the upcoming LFDT mentorship project. Deadline is March 13th 2026. More details here https://lf-decentralized-trust-mentorships.github.io/mentorship-program/latest/
 
 Ideas
+* migrate [wiki](https://lf-hyperledger.atlassian.net/wiki/spaces/BESU/pages/22157024/Hyperledger+Besu) to github
