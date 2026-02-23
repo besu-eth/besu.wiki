@@ -6,3 +6,4 @@ Ideas
   * Continuous Benchmarking - integrate EVM benchmark tooling into CI
   * RPC performance testing and improvements - may be something in Hive already?
   * Enhanced performance logging and metrics
+  * Encrypt The Mempool
