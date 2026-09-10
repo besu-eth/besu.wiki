@@ -5,7 +5,7 @@
 - [Contributing](Contributing)
 - [Working with DCO](Contributing-Working-with-DCO)
 
-** Ethereum Roadmap**
+**Ethereum Roadmap**
 
 - [Hegota Planning](hegota-eip-selection-explainer)
 
