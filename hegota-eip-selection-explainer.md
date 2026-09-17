@@ -17,6 +17,7 @@ We lean hard into 8141 and its extensions, and cleanup techdebt.
 | [7668](https://eips.ethereum.org/EIPS/eip-7668) | Remove Bloom Filters | Cleans up a receipt/logs mechanism that's largely obsolete now that clients index logs differently. |
 | [7906](https://eips.ethereum.org/EIPS/eip-7906) | Part of the Frames extension package alongside EIP-8298 and EIP-8151. We think frames extensions make sense to ship for immediate use with EIP-8141|
 | [8250](https://eips.ethereum.org/EIPS/eip-8250) | Keyed Nonces for Frame Transactions | Frames-core support. |
+| [8272](https://eips.ethereum.org/EIPS/eip-8272) | Recent Roots for Frame Transactions | Frames-core: lets private transactions reference recent on-chain state in an attester-verifiable form. |
 | [8253](https://eips.ethereum.org/EIPS/eip-8253) | Bump Nonce of Zero-Nonce Storage Accounts | State-transition cleanup that meaningfully simplifies the upcoming trie migration. Pays down techdebt|
 | [8368](https://eips.ethereum.org/EIPS/eip-8368) | CPSB Recalibration for New Gas Limit | Recalibrates cumulative pricing/state-bloat controls for the new gas limit set by Glamsterdam. |
 
@@ -41,7 +42,6 @@ We lean hard into 8141 and its extensions, and cleanup techdebt.
 | [7979](https://eips.ethereum.org/EIPS/eip-7979) | Call and Return Opcodes for the EVM | Adds new control-flow opcodes; reasonable, but adds surface to a fork already carrying two headliners worth of interaction testing. |
 | [8077](https://eips.ethereum.org/EIPS/eip-8077) | eth/XX: Announce Transactions with Nonce | Richer mempool announcements for the Frames era; needs sophisticated network simulation. |
 | [8163](https://eips.ethereum.org/EIPS/eip-8163) | Reserve EXTENSION (0xae) Opcode | A reservation with no committed consumer yet — can ride a later fork. |
-| [8272](https://eips.ethereum.org/EIPS/eip-8272) | Recent Roots for Frame Transactions | Frames-core: lets private transactions reference recent on-chain state in an attester-verifiable form. |
 | [8374](https://eips.ethereum.org/EIPS/eip-8374) | Persist Warm Access Sets Across Reverts | Net-metering repricing; paired with EIP-8358 and shouldn't carry a different grade than it does. |
 
 ## C tier — not disqualified, but ehhhhhhhh
