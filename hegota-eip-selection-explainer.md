@@ -29,6 +29,7 @@ We lean hard into 8141 and its extensions, and cleanup techdebt.
 | [8355](https://eips.ethereum.org/EIPS/eip-8355) | ML-DSA Verification Precompiles | Post-quantum work needs to start ASAP, but 3 precompiles might be a bit much. |
 | [3298](https://eips.ethereum.org/EIPS/eip-3298) | Removal of Refunds | Deletes an entire class of gas-refund metering edge cases the last fork paid for dearly. |
 | [4758](https://eips.ethereum.org/EIPS/eip-4758) | Deactivate SELFDESTRUCT | Removes the last live `SELFDESTRUCT` path — a testing hazard every future EIP otherwise has to define behavior against. Techdebt pay down. |
+| [8360](https://eips.ethereum.org/EIPS/eip-8360) | TCREATE Opcode | Replace the good parts of functionality lost by dropping SELFDESTRUCT  |
 | [7666](https://eips.ethereum.org/EIPS/eip-7666) | EVM-ify the Identity Precompile | Rewrites the identity precompile as EVM bytecode instead of native client code — a proof point for EVMification (EIP-8200). We like this one because it is simple, and a useful proof of concept. |
 | [7862](https://eips.ethereum.org/EIPS/eip-7862) | Delayed State Root | Easy to implement, performance improvement. |
 | [8131](https://eips.ethereum.org/EIPS/eip-8131) | Unified Transaction Content Floor | Bounds worst-case calldata pricing; pairs with EIP-8279 as the other half of the bounding work. |
