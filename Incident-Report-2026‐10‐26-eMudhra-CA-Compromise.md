@@ -1,5 +1,3 @@
-# Incident Report 2026-10-26 eMudhra CA Compromise
-
 _Last updated: 2026-10-26_
 
 ## Summary
